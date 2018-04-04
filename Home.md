@@ -1,14 +1,5 @@
 # Chatty Documentation
 
-## Table of contents
-
-- [GET Users](#get-users)
-- [GET / POST / PUT / DELETE User](#get-post-put-delete-user)
-- [JSON Structures](#json-structures)
-    - [User](#user)
-    - [User already taken Error](#user-already-taken-error)
-    - [User not found Error](#user-not-found-error)
-
 ## Available API Calls
 
 ### Create a new User
