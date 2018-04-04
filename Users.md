@@ -18,20 +18,6 @@
 }
 ```
 
-**Response Body**
-
-```json
-{
-    "id": 1,
-    "name": "Name",
-    "lastname": "Surname",
-    "birthday": "1997-08-10",
-    "sex": "Male",
-    "mail": "mail@host.com",
-    "username": "Test"
-}
-```
-
 **Error Response Body**
 
 ```json
@@ -73,3 +59,17 @@ Searches for a User with the username containing that piece of string.
 **API Call**
 
 `GET - PUT - DELETE http://localhost:8080/users/{uid}`
+
+**Request Body (for PUT)**
+
+```json
+{
+    "name": "Name",
+    "lastname": "Surname",
+    "birthday": "1997-08-10",
+    "sex": "Male",
+    "mail": "mail@host.com",
+    "username": "Test",
+    "password": "SuperSecret"
+}
+```
