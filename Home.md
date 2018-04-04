@@ -1,22 +1,8 @@
 # Chatty Documentation
 
+This is the current documentation of Chatty on the dev branch.
+
 ## Available API Calls
-
-### Create a new User
-
-`POST http://localhost:8080/users`
-
-**Returns** - Error if an user with the same name or email is found.
-
-### Search a User
-
-Searches for a User with the username containing that piece of string.
-
-`GET http://localhost:8080/users?byUser=username`
-
-### Retrieve / Update / Delete a User
-
-`GET - PUT - DELETE http://localhost:8080/users/{uid}`
 
 ### Create a new Chat
 
