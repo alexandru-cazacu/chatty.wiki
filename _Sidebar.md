@@ -9,3 +9,7 @@
 - [[Users]]
 - [[Chats]]
 - [[Messages]]
+
+## Contributing
+
+- [[API Template]]
