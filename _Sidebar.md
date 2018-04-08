@@ -6,9 +6,7 @@
 
 ## API Calls
 
-- [[Users]]
-- [[Chats]]
-- [[Messages]]
+- [[Create User]]
 
 ## Contributing
 
