@@ -4,11 +4,11 @@
 
 * **URL**
 
-  /users/:id
+/chats/{id}/messages
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
