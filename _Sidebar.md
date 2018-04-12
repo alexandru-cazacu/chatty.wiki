@@ -6,15 +6,26 @@
 
 ## API Calls
 
+### Authentication
+
 - [[Sign In User]]
 - [[Sign Up User]]
+
+### Users
+
 - [[Search User]]
 - [[GET User]]
 - [[PUT User]]
 - [[DELETE User]]
+
+### Chats
+
 - [[POST Chat]]
 - [[GET Chat]]
 - [[GET Chats]]
+
+### Messages
+
 - [[POST Message]]
 - [[GET Messages]]
 
