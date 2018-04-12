@@ -6,7 +6,17 @@
 
 ## API Calls
 
-- [[Create User]]
+- [[Sign In User]]
+- [[Sign Up User]]
+- [[Search User]]
+- [[GET User]]
+- [[PUT User]]
+- [[DELETE User]]
+- [[POST Chat]]
+- [[GET Chat]]
+- [[GET Chats]]
+- [[POST Message]]
+- [[GET Messages]]
 
 ## Contributing
 
