@@ -1,4 +1,4 @@
-**Show User**
+**GET Chats**
 ----
   Returns json data about a single user.
 

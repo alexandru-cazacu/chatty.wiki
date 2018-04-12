@@ -1,10 +1,10 @@
-**Show User**
+**DELETE User**
 ----
   Returns json data about a single user.
 
 * **URL**
 
-  /users/:id
+  /users
 
 * **Method:**
 
@@ -39,7 +39,7 @@
 
   ```javascript
     $.ajax({
-      url: "/users/1",
+      url: "/users",
       dataType: "json",
       type : "GET",
       success : function(r) {

@@ -1,4 +1,4 @@
-**Show User**
+**Sign In User**
 ----
   Returns json data about a single user.
 

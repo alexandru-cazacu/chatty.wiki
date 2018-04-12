@@ -1,10 +1,10 @@
-**Show User**
+**GET Messages**
 ----
   Returns json data about a single user.
 
 * **URL**
 
-  /users/:id
+  /chats/{id}/messages
 
 * **Method:**
 

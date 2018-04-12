@@ -1,10 +1,10 @@
-**Show User**
+**Sign Up User**
 ----
   Returns json data about a single user.
 
 * **URL**
 
-  /users/:id
+  /signup
 
 * **Method:**
 

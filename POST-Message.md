@@ -1,4 +1,4 @@
-**Show User**
+**POST Message**
 ----
   Returns json data about a single user.
 
