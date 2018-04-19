@@ -1,6 +1,6 @@
 **DELETE User**
 ----
-  Returns json data about a single user.
+  Returns a sucscessfully or not response.
 
 * **URL**
 
@@ -8,13 +8,13 @@
 
 * **Method:**
 
-  `GET`
+  `DELETE`
   
 *  **URL Params**
 
    **Required:**
  
-   `id=[integer]`
+   `NONE`
 
 * **Data Params**
 
@@ -23,27 +23,14 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** `{}`
  
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+    **Content:** `{}`
 
   OR
 
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-* **Sample Call:**
-
-  ```javascript
-    $.ajax({
-      url: "/users",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+    **Content:** `{}`
